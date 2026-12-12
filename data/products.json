@@ -2475,7 +2475,7 @@
       "maxShares": null,
       "uns": null,
       "inventory": 0,
-      "close": 31.72,
+      "close": 28.36,
       "profitHKD": 604312.25,
       "ccy": "HKD",
       "ticker": "7747.HK"
@@ -2513,7 +2513,7 @@
       "maxShares": null,
       "uns": null,
       "inventory": 0,
-      "close": 14.59,
+      "close": 13.5,
       "profitHKD": 483932.76,
       "ccy": "HKD",
       "ticker": "3076.HK"
@@ -2551,7 +2551,7 @@
       "maxShares": null,
       "uns": null,
       "inventory": null,
-      "close": 139.3,
+      "close": 131.2,
       "profitHKD": -66348.88,
       "ccy": "HKD",
       "ticker": "3119.HK"
@@ -16147,7 +16147,7 @@
     }
   },
   "totalNewPnlHKD": 7872101.43,
-  "priceUpdatedAt": "2026-12-12 02:41 UTC",
+  "priceUpdatedAt": "2026-12-12 11:16 UTC",
   "missingNotices": {
     "说明": "uns与通知单起点不一致=中间丢了通知单。此台账登记待补/已补的通知单。拿到7月通知单后按此补录。 [2026-08-06备注:8-5有3张8月真实新交割,数量恰与本表巧合,勿当作已补;7月丢失单仍待月结单核实补录]",
     "股数推断法": "接股(1x记法):缺口=股数;反累计行权卖出(2x记法):股数=缺口/2。金额须以通知单为准,勿用估值。",
